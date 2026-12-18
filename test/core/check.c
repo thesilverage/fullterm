@@ -1,4 +1,6 @@
-/* Fullterm core regression tests. SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyright (C) 2026 The Silver Age.
+ * Fullterm core regression tests. SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #define _DEFAULT_SOURCE
 #include "terminal.h"
 #include "pty.h"

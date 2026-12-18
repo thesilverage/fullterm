@@ -1,4 +1,5 @@
-/* Headless capture compatible with the pinned Zutty transcript harness.
+/* Copyright (C) 2026 The Silver Age.
+ * Headless capture compatible with the pinned Zutty transcript harness.
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #define _DEFAULT_SOURCE

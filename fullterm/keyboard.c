@@ -1,4 +1,5 @@
-/* Key mapping derived from Zutty, Copyright (C) 2020 Tom Szilagyi.
+/* Copyright (C) 2026 The Silver Age.
+ * Key mapping derived from Zutty, Copyright (C) 2020 Tom Szilagyi.
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #include "keyboard.h"

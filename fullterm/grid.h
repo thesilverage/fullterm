@@ -1,4 +1,5 @@
-/* fullterm, derived from Zutty by Tom Szilagyi (GPL-3.0-or-later).
+/* Copyright (C) 2026 The Silver Age.
+ * fullterm, derived from Zutty by Tom Szilagyi (GPL-3.0-or-later).
  * See LICENSE for the full license.
  */
 #ifndef FULLTERM_GRID_H

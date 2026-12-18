@@ -1,5 +1,7 @@
-/* Test-only input method for the private Wayland session.
+/* Copyright (C) 2026 The Silver Age.
+ * Test-only input method for the private Wayland session.
  * Uses the wlroots input-method-unstable-v2 protocol.
+ * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #define _POSIX_C_SOURCE 200809L
 #include <assert.h>

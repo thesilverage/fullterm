@@ -1,4 +1,6 @@
 #!/bin/sh
+# Copyright (C) 2026 The Silver Age.
+# SPDX-License-Identifier: GPL-3.0-or-later
 set -eu
 cd "$(dirname "$0")"
 scanner=${WAYLAND_SCANNER:-wayland-scanner}

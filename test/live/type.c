@@ -1,6 +1,8 @@
-/* Test-only virtual keyboard client for the private Mango display.
+/* Copyright (C) 2026 The Silver Age.
+ * Test-only virtual keyboard client for the private Mango display.
  * Protocol request signatures: virtual-keyboard-unstable-v1.
  * https://wayland.app/protocols/virtual-keyboard-unstable-v1
+ * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #define _POSIX_C_SOURCE 200809L
 #include <assert.h>

@@ -1,4 +1,6 @@
-/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyright (C) 2026 The Silver Age.
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #include "grid.h"
 #include "terminal.h"
 #include <assert.h>

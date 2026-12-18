@@ -1,4 +1,5 @@
-/* Derived from Zutty, Copyright (C) 2020 Tom Szilagyi.
+/* Copyright (C) 2026 The Silver Age.
+ * Derived from Zutty, Copyright (C) 2020 Tom Szilagyi.
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 #define _XOPEN_SOURCE 700

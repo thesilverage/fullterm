@@ -1,4 +1,5 @@
-/* fullterm, derived from Zutty.
+/* Copyright (C) 2026 The Silver Age.
+ * fullterm, derived from Zutty.
  * Copyright (C) 2020 Tom Szilagyi
  *
  * This program is free software: you can redistribute it and/or modify

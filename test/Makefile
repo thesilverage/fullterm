@@ -1,3 +1,5 @@
+# Copyright (C) 2026 The Silver Age.
+# SPDX-License-Identifier: GPL-3.0-or-later
 include $(dir $(abspath $(lastword $(MAKEFILE_LIST))))../Makefile
 .DEFAULT_GOAL := all-tests
 

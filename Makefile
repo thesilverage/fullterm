@@ -1,3 +1,5 @@
+# Copyright (C) 2026 The Silver Age.
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Normal builds require only a C compiler, Make, pkg-config and system libraries.
 SOURCE := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 BUILD ?= $(SOURCE)build/fullterm

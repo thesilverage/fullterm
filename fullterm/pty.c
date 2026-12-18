@@ -1,4 +1,5 @@
-/* Derived from Zutty, Copyright (C) 2020 Tom Szilagyi.
+/* Copyright (C) 2026 The Silver Age.
+ * Derived from Zutty, Copyright (C) 2020 Tom Szilagyi.
  * Inspired by Advanced Programming in the UNIX Environment, 3rd edition.
  * SPDX-License-Identifier: GPL-3.0-or-later
  */

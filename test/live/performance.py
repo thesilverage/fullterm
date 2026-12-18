@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 The Silver Age.
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Measure visible updates and PTY throughput on private Mango outputs."""
 import argparse
 import gzip

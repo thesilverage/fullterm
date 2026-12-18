@@ -1,3 +1,6 @@
+/* Copyright (C) 2026 The Silver Age.
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #define _POSIX_C_SOURCE 200809L
 #include "selection.h"
 #include <errno.h>

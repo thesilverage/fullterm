@@ -1,4 +1,6 @@
-/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyright (C) 2026 The Silver Age.
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #ifndef FULLTERM_SETTINGS_H
 #define FULLTERM_SETTINGS_H
 #include "terminal.h"

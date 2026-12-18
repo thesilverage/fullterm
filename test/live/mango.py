@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 The Silver Age.
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Run a real interactive shell in a private native Mango session."""
 import argparse
 import json
