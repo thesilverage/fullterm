@@ -1,5 +1,7 @@
-.lock-waf*
-.waf*
 build/
-README.html
-doc/*.html
+.devenv*
+devenv*
+.direnv/
+__pycache__/
+AGENTS.md
+ROADMAP.md
